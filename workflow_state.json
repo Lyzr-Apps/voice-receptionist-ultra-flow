@@ -1,0 +1,29 @@
+{
+  "workflow_name": "Voice AI Receptionist",
+  "workflow_description": "Inbound voice call receptionist that greets callers, answers FAQs using knowledge base, and captures caller information",
+  "agents": [
+    {
+      "agent_id": "698d978325b27d3bfba133b0",
+      "agent_name": "Voice Receptionist Agent",
+      "agent_type": "voice",
+      "has_knowledge_base": true,
+      "rag_id": "698d97671c6ae5113485c9e2",
+      "rag_name": "businessinfokbl01x",
+      "voice_config": {
+        "initiator": "human",
+        "message": "",
+        "language": "English",
+        "voice": "sage"
+      }
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "698d97671c6ae5113485c9e2",
+      "rag_name": "businessinfokbl01x",
+      "name": "business_info_kb",
+      "description": "Knowledge base containing business FAQs, services, operating hours, and company policies"
+    }
+  ],
+  "schedules": []
+}
